@@ -1,0 +1,16 @@
+# Environnement virtuel
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Données (trop lourdes pour git)
+asset/
+
+# Fichiers système
+.directory
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
